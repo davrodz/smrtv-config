@@ -51,7 +51,13 @@
         5
       ],
       "startTime": "06:07",
-      "endTime": "06:30"
+      "endTime": "06:30",
+      "category": "Cultura",
+      "longDescription": "Carpe Diem con Teresa de Jesús López Florián. Escúchalo de lunes a viernes, de 06:07 a 06:30 en 88.5 FM.",
+      "tags": [
+        "Cultura",
+        "88.5 FM"
+      ]
     },
     {
       "id": "la-puerta-magica-matutino",
@@ -67,7 +73,13 @@
         5
       ],
       "startTime": "06:30",
-      "endTime": "07:00"
+      "endTime": "07:00",
+      "category": "Infantil",
+      "longDescription": "La Puerta Mágica con Adriana Cervantes. Escúchalo de lunes a viernes, de 06:30 a 07:00 en 88.5 FM.",
+      "tags": [
+        "Infantil",
+        "88.5 FM"
+      ]
     },
     {
       "id": "inmortalidad-cangrejo",
@@ -81,7 +93,13 @@
         5
       ],
       "startTime": "07:00",
-      "endTime": "07:30"
+      "endTime": "07:30",
+      "category": "Cultura",
+      "longDescription": "La Inmortalidad del Cangrejo con Claudia Álvarez Medrano. Escúchalo los lunes, miércoles, viernes, de 07:00 a 07:30 en 88.5 FM.",
+      "tags": [
+        "Cultura",
+        "88.5 FM"
+      ]
     },
     {
       "id": "la-mananera",
@@ -97,7 +115,13 @@
         5
       ],
       "startTime": "07:30",
-      "endTime": "09:00"
+      "endTime": "09:00",
+      "category": "Noticias",
+      "longDescription": "Transmisión La Mañanera. Con Claudia sheinbaum. Escúchalo de lunes a viernes, de 07:30 a 09:00 en 88.5 FM.",
+      "tags": [
+        "Noticias",
+        "En vivo"
+      ]
     },
     {
       "id": "la-puerta-magica-sab",
@@ -110,7 +134,13 @@
         7
       ],
       "startTime": "07:30",
-      "endTime": "08:00"
+      "endTime": "08:00",
+      "category": "Infantil",
+      "longDescription": "La Puerta Mágica - sábado. Con Adriana Cervantes. Escúchalo el fin de semana, de 07:30 a 08:00 en 88.5 FM.",
+      "tags": [
+        "Infantil",
+        "88.5 FM"
+      ]
     },
     {
       "id": "buenos-dias-michoacan",
@@ -122,7 +152,13 @@
         6
       ],
       "startTime": "08:00",
-      "endTime": "09:00"
+      "endTime": "09:00",
+      "category": "Magazine",
+      "longDescription": "Buenos Días Michoacán con Manuel Ángel Cortés. Escúchalo los sábados, de 08:00 a 09:00 en 88.5 FM.",
+      "tags": [
+        "Magazine",
+        "88.5 FM"
+      ]
     },
     {
       "id": "senderos-vida",
@@ -134,7 +170,13 @@
         7
       ],
       "startTime": "08:00",
-      "endTime": "09:00"
+      "endTime": "09:00",
+      "category": "Cultura",
+      "longDescription": "Los Senderos de la Vida con Manuel Ángel Cortés. Escúchalo los domingos, de 08:00 a 09:00 en 88.5 FM.",
+      "tags": [
+        "Cultura",
+        "88.5 FM"
+      ]
     },
     {
       "id": "mananera-michoacan",
@@ -146,7 +188,13 @@
         1
       ],
       "startTime": "09:00",
-      "endTime": "09:30"
+      "endTime": "09:30",
+      "category": "Noticias",
+      "longDescription": "Mañanera Michoacán. Con Alfredo Ramírez Bedolla. Escúchalo los lunes, de 09:00 a 09:30 en 88.5 FM.",
+      "tags": [
+        "Noticias",
+        "En vivo"
+      ]
     },
     {
       "id": "voz-animal",
@@ -158,7 +206,13 @@
         6
       ],
       "startTime": "09:00",
-      "endTime": "10:00"
+      "endTime": "10:00",
+      "category": "Naturaleza",
+      "longDescription": "Voz Animal con Wendy Lara. Escúchalo los sábados, de 09:00 a 10:00 en 88.5 FM.",
+      "tags": [
+        "Naturaleza",
+        "88.5 FM"
+      ]
     },
     {
       "id": "con-su-permiso",
@@ -172,7 +226,13 @@
         5
       ],
       "startTime": "10:00",
-      "endTime": "11:00"
+      "endTime": "11:00",
+      "category": "Entrevistas",
+      "longDescription": "Con su Permiso con Yazmín David. Escúchalo los lunes, miércoles, viernes, de 10:00 a 11:00 en 88.5 FM.",
+      "tags": [
+        "Entrevistas",
+        "88.5 FM"
+      ]
     },
     {
       "id": "una-historia-una-cancion",
@@ -184,7 +244,13 @@
         2
       ],
       "startTime": "10:00",
-      "endTime": "11:00"
+      "endTime": "11:00",
+      "category": "Música",
+      "longDescription": "Una Historia Una Canción con Yazmín David. Escúchalo los martes, de 10:00 a 11:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "variaciones-yazmin",
@@ -196,7 +262,13 @@
         4
       ],
       "startTime": "10:00",
-      "endTime": "11:00"
+      "endTime": "11:00",
+      "category": "Música",
+      "longDescription": "Variaciones con Yazmín David. Escúchalo los jueves, de 10:00 a 11:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "el-estanquillo-mat",
@@ -208,7 +280,13 @@
         1
       ],
       "startTime": "11:00",
-      "endTime": "12:00"
+      "endTime": "12:00",
+      "category": "Magazine",
+      "longDescription": "El Estanquillo con Edith Jiménez. Escúchalo los lunes, de 11:00 a 12:00 en 88.5 FM.",
+      "tags": [
+        "Magazine",
+        "88.5 FM"
+      ]
     },
     {
       "id": "conexion-pilar",
@@ -223,7 +301,13 @@
         5
       ],
       "startTime": "11:00",
-      "endTime": "12:00"
+      "endTime": "12:00",
+      "category": "Magazine",
+      "longDescription": "Conexión con Pilar Barrón. Escúchalo los martes, miércoles, jueves, viernes, de 11:00 a 12:00 en 88.5 FM.",
+      "tags": [
+        "Magazine",
+        "88.5 FM"
+      ]
     },
     {
       "id": "cinco-al-compas",
@@ -235,7 +319,13 @@
         7
       ],
       "startTime": "11:00",
-      "endTime": "12:00"
+      "endTime": "12:00",
+      "category": "Música",
+      "longDescription": "Cinco al Compás (DANAUS). Escúchalo los domingos, de 11:00 a 12:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "entre-fronteras",
@@ -247,7 +337,13 @@
         2
       ],
       "startTime": "12:00",
-      "endTime": "12:30"
+      "endTime": "12:30",
+      "category": "Cultura",
+      "longDescription": "Entre Fronteras con Marivel Valle. Escúchalo los martes, de 12:00 a 12:30 en 88.5 FM.",
+      "tags": [
+        "Cultura",
+        "88.5 FM"
+      ]
     },
     {
       "id": "conoce-tus-derechos",
@@ -259,7 +355,13 @@
         3
       ],
       "startTime": "12:00",
-      "endTime": "12:30"
+      "endTime": "12:30",
+      "category": "Educación",
+      "longDescription": "Conoce tus Derechos (CEDH). Con Claudia Álvarez Medrano. Escúchalo los miércoles, de 12:00 a 12:30 en 88.5 FM.",
+      "tags": [
+        "Educación",
+        "88.5 FM"
+      ]
     },
     {
       "id": "disfruta-michoacan",
@@ -271,7 +373,13 @@
         5
       ],
       "startTime": "12:00",
-      "endTime": "12:30"
+      "endTime": "12:30",
+      "category": "Cultura",
+      "longDescription": "Disfruta Michoacán. Con Carlos Prado. Escúchalo los viernes, de 12:00 a 12:30 en 88.5 FM.",
+      "tags": [
+        "Cultura",
+        "88.5 FM"
+      ]
     },
     {
       "id": "anos-maravilloso",
@@ -283,7 +391,13 @@
         6
       ],
       "startTime": "12:00",
-      "endTime": "14:00"
+      "endTime": "14:00",
+      "category": "Música",
+      "longDescription": "Los Años Maravillosos. Con Joaquín Pardavé. Escúchalo los sábados, de 12:00 a 14:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "noticiario-enterate",
@@ -299,7 +413,13 @@
         5
       ],
       "startTime": "12:30",
-      "endTime": "13:00"
+      "endTime": "13:00",
+      "category": "Noticias",
+      "longDescription": "Noticiario Entérate. Con Cesar Guillen. Escúchalo de lunes a viernes, de 12:30 a 13:00 en 88.5 FM.",
+      "tags": [
+        "Noticias",
+        "En vivo"
+      ]
     },
     {
       "id": "abrazos-sonoros",
@@ -311,7 +431,13 @@
         1
       ],
       "startTime": "13:00",
-      "endTime": "14:00"
+      "endTime": "14:00",
+      "category": "Música",
+      "longDescription": "Abrazos Sonoros. Con Magali Soriano. Escúchalo los lunes, de 13:00 a 14:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "frecuencia-central",
@@ -324,7 +450,13 @@
         5
       ],
       "startTime": "13:00",
-      "endTime": "14:00"
+      "endTime": "14:00",
+      "category": "Música",
+      "longDescription": "Frecuencia Central. Con Gustavo Baeza. Escúchalo los miércoles, viernes, de 13:00 a 14:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "smrtv-noticias-radio",
@@ -340,7 +472,13 @@
         5
       ],
       "startTime": "14:00",
-      "endTime": "15:00"
+      "endTime": "15:00",
+      "category": "Noticias",
+      "longDescription": "SMRTV Noticias - Periodismo Radiofónico. Con Dafne Gutiérrez y Erich Cerpa. Escúchalo de lunes a viernes, de 14:00 a 15:00 en 88.5 FM.",
+      "tags": [
+        "Noticias",
+        "En vivo"
+      ]
     },
     {
       "id": "clasificacion-c-ciencia",
@@ -352,7 +490,13 @@
         6
       ],
       "startTime": "14:00",
-      "endTime": "15:00"
+      "endTime": "15:00",
+      "category": "Ciencia",
+      "longDescription": "Clasificación C, con C de Ciencia. Con Cory González. Escúchalo los sábados, de 14:00 a 15:00 en 88.5 FM.",
+      "tags": [
+        "Ciencia",
+        "88.5 FM"
+      ]
     },
     {
       "id": "cantata-nuevo-dia",
@@ -368,7 +512,13 @@
         5
       ],
       "startTime": "15:00",
-      "endTime": "15:30"
+      "endTime": "15:30",
+      "category": "Música",
+      "longDescription": "Cantata para un Nuevo Día con Damarys Florián. Escúchalo de lunes a viernes, de 15:00 a 15:30 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "lugares-comunes",
@@ -380,7 +530,13 @@
         6
       ],
       "startTime": "15:00",
-      "endTime": "17:00"
+      "endTime": "17:00",
+      "category": "Cultura",
+      "longDescription": "Lugares Comunes con Gustavo Ogarrio. Escúchalo los sábados, de 15:00 a 17:00 en 88.5 FM.",
+      "tags": [
+        "Cultura",
+        "88.5 FM"
+      ]
     },
     {
       "id": "carpe-diem-vespertino",
@@ -396,7 +552,13 @@
         5
       ],
       "startTime": "15:30",
-      "endTime": "16:00"
+      "endTime": "16:00",
+      "category": "Cultura",
+      "longDescription": "Carpe Diem vespertino con Teresa de Jesús López Florián. Escúchalo de lunes a viernes, de 15:30 a 16:00 en 88.5 FM.",
+      "tags": [
+        "Cultura",
+        "88.5 FM"
+      ]
     },
     {
       "id": "podcast-poder-judicial",
@@ -408,7 +570,13 @@
         1
       ],
       "startTime": "16:00",
-      "endTime": "16:30"
+      "endTime": "16:30",
+      "category": "Educación",
+      "longDescription": "El Arte de lo Bueno y lo Justo. Con Astrid Del Ángel. Escúchalo los lunes, de 16:00 a 16:30 en 88.5 FM.",
+      "tags": [
+        "Educación",
+        "88.5 FM"
+      ]
     },
     {
       "id": "venus-de-marfil",
@@ -420,7 +588,13 @@
         2
       ],
       "startTime": "16:00",
-      "endTime": "17:00"
+      "endTime": "17:00",
+      "category": "Cultura",
+      "longDescription": "Venus de Marfil con Teresa de Jesús López Florián. Escúchalo los martes, de 16:00 a 17:00 en 88.5 FM.",
+      "tags": [
+        "Cultura",
+        "88.5 FM"
+      ]
     },
     {
       "id": "artas-plastas",
@@ -432,7 +606,13 @@
         5
       ],
       "startTime": "16:00",
-      "endTime": "16:30"
+      "endTime": "16:30",
+      "category": "Entretenimiento",
+      "longDescription": "Hartas Plastas con Armando Carreño. Escúchalo los viernes, de 16:00 a 16:30 en 88.5 FM.",
+      "tags": [
+        "Entretenimiento",
+        "88.5 FM"
+      ]
     },
     {
       "id": "idilio-dos-con-salsa",
@@ -444,7 +624,13 @@
         7
       ],
       "startTime": "16:00",
-      "endTime": "18:00"
+      "endTime": "18:00",
+      "category": "Música",
+      "longDescription": "Idilio: Dos con Salsa con Rubén Villagrán. Escúchalo los domingos, de 16:00 a 18:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "saber-mas",
@@ -456,7 +642,13 @@
         1
       ],
       "startTime": "16:30",
-      "endTime": "17:00"
+      "endTime": "17:00",
+      "category": "Educación",
+      "longDescription": "Saber Más (UMSNH). Escúchalo los lunes, de 16:30 a 17:00 en 88.5 FM.",
+      "tags": [
+        "Educación",
+        "88.5 FM"
+      ]
     },
     {
       "id": "charlas-ciudadanas",
@@ -468,7 +660,13 @@
         5
       ],
       "startTime": "16:30",
-      "endTime": "17:00"
+      "endTime": "17:00",
+      "category": "Educación",
+      "longDescription": "Charlas Ciudadanas (IEM). Escúchalo los viernes, de 16:30 a 17:00 en 88.5 FM.",
+      "tags": [
+        "Educación",
+        "88.5 FM"
+      ]
     },
     {
       "id": "sonidos-musica-rosas",
@@ -480,7 +678,13 @@
         1
       ],
       "startTime": "17:00",
-      "endTime": "18:00"
+      "endTime": "18:00",
+      "category": "Música",
+      "longDescription": "Los Sonidos de la Música - Conservatorio de las Rosas. Escúchalo los lunes, de 17:00 a 18:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "la-caja-negra",
@@ -493,7 +697,13 @@
         4
       ],
       "startTime": "17:00",
-      "endTime": "18:00"
+      "endTime": "18:00",
+      "category": "Entrevistas",
+      "longDescription": "La Caja Negra con Juan Carlos Trejo. Escúchalo los martes, jueves, de 17:00 a 18:00 en 88.5 FM.",
+      "tags": [
+        "Entrevistas",
+        "88.5 FM"
+      ]
     },
     {
       "id": "el-estanquillo-vesp",
@@ -505,7 +715,13 @@
         3
       ],
       "startTime": "17:00",
-      "endTime": "18:00"
+      "endTime": "18:00",
+      "category": "Magazine",
+      "longDescription": "El Estanquillo con Edith Jiménez - vespertino. Escúchalo los miércoles, de 17:00 a 18:00 en 88.5 FM.",
+      "tags": [
+        "Magazine",
+        "88.5 FM"
+      ]
     },
     {
       "id": "Pastel-roberto",
@@ -517,7 +733,13 @@
         6
       ],
       "startTime": "17:00",
-      "endTime": "19:00"
+      "endTime": "19:00",
+      "category": "Música",
+      "longDescription": "Pastel con Roberto Castro. Escúchalo los sábados, de 17:00 a 19:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "circulo-crianza",
@@ -529,7 +751,13 @@
         1
       ],
       "startTime": "18:00",
-      "endTime": "19:00"
+      "endTime": "19:00",
+      "category": "Familia",
+      "longDescription": "Círculo de Crianza, Educando con Amor con Janet Sigala. Escúchalo los lunes, de 18:00 a 19:00 en 88.5 FM.",
+      "tags": [
+        "Familia",
+        "88.5 FM"
+      ]
     },
     {
       "id": "icti",
@@ -541,7 +769,13 @@
         2
       ],
       "startTime": "18:00",
-      "endTime": "18:30"
+      "endTime": "18:30",
+      "category": "Ciencia",
+      "longDescription": "Escucha Conciencia - ICTI. Escúchalo los martes, de 18:00 a 18:30 en 88.5 FM.",
+      "tags": [
+        "Ciencia",
+        "88.5 FM"
+      ]
     },
     {
       "id": "fusion-enrique",
@@ -553,7 +787,13 @@
         3
       ],
       "startTime": "18:00",
-      "endTime": "19:00"
+      "endTime": "19:00",
+      "category": "Música",
+      "longDescription": "Fusión con Enrique Vázquez. Escúchalo los miércoles, de 18:00 a 19:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "paralelo-19",
@@ -565,7 +805,13 @@
         4
       ],
       "startTime": "18:00",
-      "endTime": "18:30"
+      "endTime": "18:30",
+      "category": "Cultura",
+      "longDescription": "Paralelo 19 con Ana Claudia Nepote. Escúchalo los jueves, de 18:00 a 18:30 en 88.5 FM.",
+      "tags": [
+        "Cultura",
+        "88.5 FM"
+      ]
     },
     {
       "id": "pastel-roberto-rep",
@@ -577,7 +823,13 @@
         7
       ],
       "startTime": "18:00",
-      "endTime": "20:00"
+      "endTime": "20:00",
+      "category": "Música",
+      "longDescription": "Pastel con Roberto Castro (Repetición). Escúchalo los domingos, de 18:00 a 20:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "recargado-2-0",
@@ -590,7 +842,13 @@
         3
       ],
       "startTime": "19:00",
-      "endTime": "20:00"
+      "endTime": "20:00",
+      "category": "Música",
+      "longDescription": "Recargado 2.0 con Adriana Cervantes. Escúchalo los lunes, miércoles, de 19:00 a 20:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "fusion-repeticion",
@@ -602,7 +860,13 @@
         6
       ],
       "startTime": "19:00",
-      "endTime": "20:00"
+      "endTime": "20:00",
+      "category": "Música",
+      "longDescription": "Fusión con Enrique Vázquez (Repetición). Escúchalo los sábados, de 19:00 a 20:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "noticiero-cientifico",
@@ -614,7 +878,13 @@
         1
       ],
       "startTime": "20:00",
-      "endTime": "20:30"
+      "endTime": "20:30",
+      "category": "Ciencia",
+      "longDescription": "Noticiero Científico y Cultural Iberoamericano (NCC). Con Ana Cristina Olvera e Iván Carrillo. Escúchalo los lunes, de 20:00 a 20:30 en 88.5 FM.",
+      "tags": [
+        "Ciencia",
+        "88.5 FM"
+      ]
     },
     {
       "id": "concierto-urbano",
@@ -626,7 +896,13 @@
         3
       ],
       "startTime": "20:00",
-      "endTime": "22:00"
+      "endTime": "22:00",
+      "category": "Música",
+      "longDescription": "Concierto Urbano Radio. Con Ángel Maldonado. Escúchalo los miércoles, de 20:00 a 22:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "nocturnia",
@@ -638,7 +914,13 @@
         6
       ],
       "startTime": "20:00",
-      "endTime": "21:00"
+      "endTime": "21:00",
+      "category": "Música",
+      "longDescription": "Nocturnia con Eduardo Bermúdez. Escúchalo los sábados, de 20:00 a 21:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "variaciones-repeticion",
@@ -650,7 +932,13 @@
         7
       ],
       "startTime": "20:00",
-      "endTime": "21:00"
+      "endTime": "21:00",
+      "category": "Música",
+      "longDescription": "Variaciones (Repetición) con Yazmín David. Escúchalo los domingos, de 20:00 a 21:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "una-historia-cancion-rep",
@@ -662,7 +950,13 @@
         4
       ],
       "startTime": "21:00",
-      "endTime": "22:00"
+      "endTime": "22:00",
+      "category": "Música",
+      "longDescription": "Una Historia Una Canción (Repetición). Escúchalo los jueves, de 21:00 a 22:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "el-muladar",
@@ -674,7 +968,13 @@
         5
       ],
       "startTime": "21:00",
-      "endTime": "23:00"
+      "endTime": "23:00",
+      "category": "Entretenimiento",
+      "longDescription": "El Muladar con el Licenciado Munguia. Escúchalo los viernes, de 21:00 a 23:00 en 88.5 FM.",
+      "tags": [
+        "Entretenimiento",
+        "88.5 FM"
+      ]
     },
     {
       "id": "historia-resistencia",
@@ -686,7 +986,13 @@
         1
       ],
       "startTime": "22:00",
-      "endTime": "23:00"
+      "endTime": "23:00",
+      "category": "Música",
+      "longDescription": "La Historia de la Resistencia Auditiva con Héctor Jacobo. Escúchalo los lunes, de 22:00 a 23:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "extrano-retorno-venlo",
@@ -698,7 +1004,13 @@
         2
       ],
       "startTime": "22:00",
-      "endTime": "23:00"
+      "endTime": "23:00",
+      "category": "Entretenimiento",
+      "longDescription": "El Extraño Retorno del Dr. Venilo con Héctor Jacobo. Escúchalo los martes, de 22:00 a 23:00 en 88.5 FM.",
+      "tags": [
+        "Entretenimiento",
+        "88.5 FM"
+      ]
     },
     {
       "id": "archivo-centinela",
@@ -710,7 +1022,13 @@
         3
       ],
       "startTime": "22:00",
-      "endTime": "23:00"
+      "endTime": "23:00",
+      "category": "Entretenimiento",
+      "longDescription": "El Archivo del Centinela con Héctor Jacobo. Escúchalo los miércoles, de 22:00 a 23:00 en 88.5 FM.",
+      "tags": [
+        "Entretenimiento",
+        "88.5 FM"
+      ]
     },
     {
       "id": "pulso-106-9",
@@ -722,7 +1040,13 @@
         4
       ],
       "startTime": "22:00",
-      "endTime": "23:00"
+      "endTime": "23:00",
+      "category": "Música",
+      "longDescription": "Pulso 106.9 con Sonia León. Escúchalo los jueves, de 22:00 a 23:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "hora-nacional",
@@ -734,7 +1058,13 @@
         7
       ],
       "startTime": "22:00",
-      "endTime": "22:30"
+      "endTime": "22:30",
+      "category": "Noticias",
+      "longDescription": "La Hora Nacional. Con Leonora Milán y Javier Ramírez. Escúchalo los domingos, de 22:00 a 22:30 en 88.5 FM.",
+      "tags": [
+        "Noticias",
+        "En vivo"
+      ]
     },
     {
       "id": "musica-resistencia",
@@ -746,7 +1076,13 @@
         1
       ],
       "startTime": "23:00",
-      "endTime": "24:00"
+      "endTime": "24:00",
+      "category": "Música",
+      "longDescription": "Música de la Resistencia. Con Héctor Jacobo. Escúchalo los lunes, de 23:00 a 24:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "media-hora-estatal",
@@ -758,7 +1094,13 @@
         7
       ],
       "startTime": "22:30",
-      "endTime": "23:00"
+      "endTime": "23:00",
+      "category": "Noticias",
+      "longDescription": "Media Hora Estatal. Con Pilar Barrón. Escúchalo los domingos, de 22:30 a 23:00 en 88.5 FM.",
+      "tags": [
+        "Noticias",
+        "En vivo"
+      ]
     },
     {
       "id": "lugares-comunes-domingo",
@@ -770,7 +1112,13 @@
         7
       ],
       "startTime": "14:00",
-      "endTime": "16:00"
+      "endTime": "16:00",
+      "category": "Cultura",
+      "longDescription": "Lugares Comunes con Gustavo Ogarrio. Escúchalo los domingos, de 14:00 a 16:00 en 88.5 FM.",
+      "tags": [
+        "Cultura",
+        "88.5 FM"
+      ]
     },
     {
       "id": "pulso-106-9-sabado",
@@ -782,7 +1130,13 @@
         6
       ],
       "startTime": "21:00",
-      "endTime": "22:00"
+      "endTime": "22:00",
+      "category": "Música",
+      "longDescription": "Pulso 106.9 con Sonia León. Escúchalo los sábados, de 21:00 a 22:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "recargado-2-0-2-horas",
@@ -794,7 +1148,13 @@
         5
       ],
       "startTime": "18:00",
-      "endTime": "20:00"
+      "endTime": "20:00",
+      "category": "Música",
+      "longDescription": "Recargado 2.0 con Adriana Cervantes. Escúchalo los viernes, de 18:00 a 20:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "cantata-para-un-nuevo-dia-finde",
@@ -807,7 +1167,13 @@
         7
       ],
       "startTime": "06:30",
-      "endTime": "07:00"
+      "endTime": "07:00",
+      "category": "Música",
+      "longDescription": "Cantata para un Nuevo Día con Damarys Florián. Escúchalo el fin de semana, de 06:30 a 07:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     },
     {
       "id": "tu-espacio-musical",
@@ -823,7 +1189,13 @@
         5
       ],
       "startTime": "05:00",
-      "endTime": "06:00"
+      "endTime": "06:00",
+      "category": "Música",
+      "longDescription": "Tu espacio musical. Con Oswaldo García y Jessica Dominguez. Escúchalo de lunes a viernes, de 05:00 a 06:00 en 88.5 FM.",
+      "tags": [
+        "Música",
+        "88.5 FM"
+      ]
     }
   ],
   "features": {
@@ -886,7 +1258,18 @@
         "Vie",
         "Sáb",
         "Dom"
-      ]
+      ],
+      "detailAbout": "Acerca del programa",
+      "detailSchedule": "Horario",
+      "detailHost": "Conductor",
+      "detailHostBio": "Sobre el conductor",
+      "detailTags": "Temas",
+      "detailListenLive": "Escuchar en vivo",
+      "detailShare": "Compartir programa",
+      "detailDuration": "Duración",
+      "detailDays": "Días",
+      "detailCategory": "Categoría",
+      "detailClose": "Cerrar"
     },
     "contact": {
       "title": "Contacto",
