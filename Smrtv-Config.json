@@ -1199,7 +1199,7 @@
     }
   ],
   "features": {
-    "showBitrate": true,
+    "showBitrate": false,
     "showSongHistory": true,
     "sleepTimerOptions": [
       15,
