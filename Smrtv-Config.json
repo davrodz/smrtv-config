@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 7,
   "app": {
     "name": "SM+ Radio",
     "frequency": "88.5 FM",
@@ -188,9 +188,9 @@
         1
       ],
       "startTime": "09:00",
-      "endTime": "09:30",
+      "endTime": "10:00",
       "category": "Noticias",
-      "longDescription": "Mañanera Michoacán. Con Alfredo Ramírez Bedolla. Escúchalo los lunes, de 09:00 a 09:30 en 88.5 FM.",
+      "longDescription": "Mañanera Michoacán. Con Alfredo Ramírez Bedolla. Escúchalo los lunes, de 09:00 a 10:00 en 88.5 FM.",
       "tags": [
         "Noticias",
         "En vivo"
@@ -929,12 +929,12 @@
       "host": "Eduardo Bermúdez",
       "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
       "days": [
-        6
+        5
       ],
       "startTime": "20:00",
       "endTime": "21:00",
       "category": "Música",
-      "longDescription": "Nocturnia con Eduardo Bermúdez. Escúchalo los sábados, de 20:00 a 21:00 en 88.5 FM.",
+      "longDescription": "Nocturnia con Eduardo Bermúdez. Escúchalo los viernes, de 20:00 a 21:00 en 88.5 FM.",
       "tags": [
         "Música",
         "88.5 FM"
@@ -1130,9 +1130,9 @@
         7
       ],
       "startTime": "14:00",
-      "endTime": "15:00",
+      "endTime": "16:00",
       "category": "Cultura",
-      "longDescription": "Lugares Comunes con Gustavo Ogarrio (Repetición). Escúchalo los domingos, de 14:00 a 15:00 en 88.5 FM.",
+      "longDescription": "Lugares Comunes con Gustavo Ogarrio (Repetición). Escúchalo los domingos, de 14:00 a 16:00 en 88.5 FM.",
       "tags": [
         "Cultura",
         "88.5 FM"
@@ -1181,12 +1181,13 @@
       "host": "Damrys Florián",
       "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/cantata-nuevo-dia.jpg",
       "days": [
-        6
+        6,
+        7
       ],
       "startTime": "06:30",
       "endTime": "07:00",
       "category": "Música",
-      "longDescription": "Cantata para un Nuevo Día con Damrys Florián. Escúchalo los sábados, de 06:30 a 07:00 en 88.5 FM.",
+      "longDescription": "Cantata para un Nuevo Día con Damrys Florián. Escúchalo el fin de semana, de 06:30 a 07:00 en 88.5 FM.",
       "tags": [
         "Música",
         "88.5 FM"
