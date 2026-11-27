@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "app": {
     "name": "SM+ Radio",
     "frequency": "88.5 FM",
@@ -382,6 +382,24 @@
       ]
     },
     {
+      "id": "cosechando-ideas",
+      "name": "Cosechando Ideas",
+      "description": "Cosechando Ideas con Marx Aguirre",
+      "host": "Marx Aguirre",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "days": [
+        1
+      ],
+      "startTime": "12:00",
+      "endTime": "12:30",
+      "category": "Cultura",
+      "longDescription": "Cosechando Ideas con Marx Aguirre. Escúchalo los lunes, de 12:00 a 12:30 en 88.5 FM.",
+      "tags": [
+        "Cultura",
+        "88.5 FM"
+      ]
+    },
+    {
       "id": "anos-maravilloso",
       "name": "Los Años Maravilloso",
       "description": "Los Años Maravillosos",
@@ -461,8 +479,8 @@
     {
       "id": "smrtv-noticias-radio",
       "name": "SMRTV Noticias - Periodismo Radiofónico",
-      "description": "SMRTV Noticias - Periodismo Radiofónico",
-      "host": "Dafne Gutiérrez y Erich Cerpa",
+      "description": "SMRTV Noticias - Periodismo Radiofónico con Dafne Gutiérrez, Rafael Silva y Erich Cerpa",
+      "host": "Dafne Gutiérrez, Rafael Silva y Erich Cerpa",
       "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
       "days": [
         1,
@@ -474,7 +492,7 @@
       "startTime": "14:00",
       "endTime": "15:00",
       "category": "Noticias",
-      "longDescription": "SMRTV Noticias - Periodismo Radiofónico. Con Dafne Gutiérrez y Erich Cerpa. Escúchalo de lunes a viernes, de 14:00 a 15:00 en 88.5 FM.",
+      "longDescription": "SMRTV Noticias - Periodismo Radiofónico con Dafne Gutiérrez, Rafael Silva y Erich Cerpa. Escúchalo de lunes a viernes, de 14:00 a 15:00 en 88.5 FM.",
       "tags": [
         "Noticias",
         "En vivo"
@@ -483,8 +501,8 @@
     {
       "id": "clasificacion-c-ciencia",
       "name": "Clasificación C, con C de Ciencia",
-      "description": "Clasificación C, con C de Ciencia",
-      "host": "Cory González",
+      "description": "Clasificación C, con C de Ciencia con Cony González",
+      "host": "Cony González",
       "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/clasificacion-c-ciencia.jpg",
       "days": [
         6
@@ -492,7 +510,7 @@
       "startTime": "14:00",
       "endTime": "15:00",
       "category": "Ciencia",
-      "longDescription": "Clasificación C, con C de Ciencia. Con Cory González. Escúchalo los sábados, de 14:00 a 15:00 en 88.5 FM.",
+      "longDescription": "Clasificación C, con C de Ciencia con Cony González. Escúchalo los sábados, de 14:00 a 15:00 en 88.5 FM.",
       "tags": [
         "Ciencia",
         "88.5 FM"
@@ -501,8 +519,8 @@
     {
       "id": "cantata-nuevo-dia",
       "name": "Cantata para un Nuevo Día",
-      "description": "Cantata para un Nuevo Día con Damarys Florián",
-      "host": "Damarys Florián",
+      "description": "Cantata para un Nuevo Día con Damrys Florián",
+      "host": "Damrys Florián",
       "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/cantata-nuevo-dia.jpg",
       "days": [
         1,
@@ -514,7 +532,7 @@
       "startTime": "15:00",
       "endTime": "15:30",
       "category": "Música",
-      "longDescription": "Cantata para un Nuevo Día con Damarys Florián. Escúchalo de lunes a viernes, de 15:00 a 15:30 en 88.5 FM.",
+      "longDescription": "Cantata para un Nuevo Día con Damrys Florián. Escúchalo de lunes a viernes, de 15:00 a 15:30 en 88.5 FM.",
       "tags": [
         "Música",
         "88.5 FM"
@@ -561,20 +579,20 @@
       ]
     },
     {
-      "id": "podcast-poder-judicial",
-      "name": "Podcast del Poder Judicial",
+      "id": "el-arte-de-lo-bueno-y-lo-justo",
+      "name": "El Arte de lo Bueno y lo Justo",
       "description": "El Arte de lo Bueno y lo Justo",
-      "host": "Astrid Del Ángel",
+      "host": "",
       "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
       "days": [
         1
       ],
       "startTime": "16:00",
       "endTime": "16:30",
-      "category": "Educación",
-      "longDescription": "El Arte de lo Bueno y lo Justo. Con Astrid Del Ángel. Escúchalo los lunes, de 16:00 a 16:30 en 88.5 FM.",
+      "category": "Cultura",
+      "longDescription": "El Arte de lo Bueno y lo Justo. Escúchalo los lunes, de 16:00 a 16:30 en 88.5 FM.",
       "tags": [
-        "Educación",
+        "Cultura",
         "88.5 FM"
       ]
     },
@@ -598,8 +616,8 @@
     },
     {
       "id": "artas-plastas",
-      "name": "Hartas Plastas",
-      "description": "Hartas Plastas con Armando Carreño",
+      "name": "Artas Plastas",
+      "description": "Artas Plastas con Armando Carreño",
       "host": "Armando Carreño",
       "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/artas-plastas.jpg",
       "days": [
@@ -608,7 +626,7 @@
       "startTime": "16:00",
       "endTime": "16:30",
       "category": "Entretenimiento",
-      "longDescription": "Hartas Plastas con Armando Carreño. Escúchalo los viernes, de 16:00 a 16:30 en 88.5 FM.",
+      "longDescription": "Artas Plastas con Armando Carreño. Escúchalo los viernes, de 16:00 a 16:30 en 88.5 FM.",
       "tags": [
         "Entretenimiento",
         "88.5 FM"
@@ -733,9 +751,9 @@
         6
       ],
       "startTime": "17:00",
-      "endTime": "19:00",
+      "endTime": "18:30",
       "category": "Música",
-      "longDescription": "Pastel con Roberto Castro. Escúchalo los sábados, de 17:00 a 19:00 en 88.5 FM.",
+      "longDescription": "Pastel con Roberto Castro. Escúchalo los sábados, de 17:00 a 18:30 en 88.5 FM.",
       "tags": [
         "Música",
         "88.5 FM"
@@ -818,7 +836,7 @@
       "name": "Pastel",
       "description": "Pastel con Roberto Castro (Repetición)",
       "host": "Roberto Castro (Repetición)",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/Pastel-roberto.jpg",
       "days": [
         7
       ],
@@ -927,7 +945,7 @@
       "name": "Variaciones (Repetición)",
       "description": "Variaciones (Repetición) con Yazmín David",
       "host": "Yazmín David",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/variaciones.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/variaciones-yazmin.jpg",
       "days": [
         7
       ],
@@ -961,8 +979,8 @@
     {
       "id": "el-muladar",
       "name": "El Muladar",
-      "description": "El Muladar con el Licenciado Munguia",
-      "host": "Licenciado Munguia",
+      "description": "El Muladar con El Licenciado Munguía",
+      "host": "El Licenciado Munguía",
       "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/el-muladar.jpg",
       "days": [
         5
@@ -970,7 +988,7 @@
       "startTime": "21:00",
       "endTime": "23:00",
       "category": "Entretenimiento",
-      "longDescription": "El Muladar con el Licenciado Munguia. Escúchalo los viernes, de 21:00 a 23:00 en 88.5 FM.",
+      "longDescription": "El Muladar con El Licenciado Munguía. Escúchalo los viernes, de 21:00 a 23:00 en 88.5 FM.",
       "tags": [
         "Entretenimiento",
         "88.5 FM"
@@ -996,8 +1014,8 @@
     },
     {
       "id": "extrano-retorno-venlo",
-      "name": "El Extraño Retorno del Dr. Venilo",
-      "description": "El Extraño Retorno del Dr. Venilo con Héctor Jacobo",
+      "name": "El Extraño Retorno del Dr. Vinilo",
+      "description": "El Extraño Retorno del Dr. Vinilo con Héctor Jacobo",
       "host": "Héctor Jacobo",
       "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
       "days": [
@@ -1006,7 +1024,7 @@
       "startTime": "22:00",
       "endTime": "23:00",
       "category": "Entretenimiento",
-      "longDescription": "El Extraño Retorno del Dr. Venilo con Héctor Jacobo. Escúchalo los martes, de 22:00 a 23:00 en 88.5 FM.",
+      "longDescription": "El Extraño Retorno del Dr. Vinilo con Héctor Jacobo. Escúchalo los martes, de 22:00 a 23:00 en 88.5 FM.",
       "tags": [
         "Entretenimiento",
         "88.5 FM"
@@ -1105,16 +1123,16 @@
     {
       "id": "lugares-comunes-domingo",
       "name": "Lugares Comunes Domingo",
-      "description": "Lugares Comunes con Gustavo Ogarrio",
+      "description": "Lugares Comunes con Gustavo Ogarrio (Repetición)",
       "host": "Gustavo Ogarrio",
       "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/lugares-comunes.jpg",
       "days": [
         7
       ],
       "startTime": "14:00",
-      "endTime": "16:00",
+      "endTime": "15:00",
       "category": "Cultura",
-      "longDescription": "Lugares Comunes con Gustavo Ogarrio. Escúchalo los domingos, de 14:00 a 16:00 en 88.5 FM.",
+      "longDescription": "Lugares Comunes con Gustavo Ogarrio (Repetición). Escúchalo los domingos, de 14:00 a 15:00 en 88.5 FM.",
       "tags": [
         "Cultura",
         "88.5 FM"
@@ -1159,17 +1177,16 @@
     {
       "id": "cantata-para-un-nuevo-dia-finde",
       "name": "Cantata para un Nuevo Día",
-      "description": "Cantata para un Nuevo Día con Damarys Florián",
-      "host": "Damarys Florián",
+      "description": "Cantata para un Nuevo Día con Damrys Florián",
+      "host": "Damrys Florián",
       "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/cantata-nuevo-dia.jpg",
       "days": [
-        6,
-        7
+        6
       ],
       "startTime": "06:30",
       "endTime": "07:00",
       "category": "Música",
-      "longDescription": "Cantata para un Nuevo Día con Damarys Florián. Escúchalo el fin de semana, de 06:30 a 07:00 en 88.5 FM.",
+      "longDescription": "Cantata para un Nuevo Día con Damrys Florián. Escúchalo los sábados, de 06:30 a 07:00 en 88.5 FM.",
       "tags": [
         "Música",
         "88.5 FM"
@@ -1199,7 +1216,7 @@
     }
   ],
   "features": {
-    "showBitrate": false,
+    "showBitrate": true,
     "showSongHistory": true,
     "sleepTimerOptions": [
       15,
