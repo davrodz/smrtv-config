@@ -422,7 +422,7 @@
       "name": "Noticiario: Entérate",
       "description": "Noticiario Entérate",
       "host": "Cesar Guillen",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/noticiario-enterate.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/enterate.jpg",
       "days": [
         1,
         2,
