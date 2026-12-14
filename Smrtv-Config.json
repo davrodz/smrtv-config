@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "app": {
     "name": "SM+ Radio",
     "frequency": "88.5 FM",
@@ -34,7 +34,8 @@
     "whatsappMessage": "Hola SMRTV, los escucho en 88.5 FM Desde La App",
     "phone": "+524433235067",
     "website": "https://sistemamichoacano.tv",
-    "email": "sistemamichradio@gmail.com"
+    "email": "sistemamichradio@gmail.com",
+    "twitch": "https://www.twitch.tv/sistemamichoacano/"
   },
   "programs": [
     {
@@ -1257,7 +1258,85 @@
       "sessionDurationTitle": "TIEMPO EN VIVO",
       "streamURLLabel": "Stream URL",
       "bytesTotalLabel": "Bytes totales",
-      "tipText": "💡 128 kbps ≈ 16 KB/s • 1 hora ≈ 57 MB • 8 horas ≈ 460 MB"
+      "tipText": "💡 128 kbps ≈ 16 KB/s • 1 hora ≈ 57 MB • 8 horas ≈ 460 MB",
+      "continuousMusic": "Música continua",
+      "stationStatusFormat": "SMRTV-FM • %1$@",
+      "eqUnavailable": "EQ no disponible en este modo",
+      "compatibleMode": "Modo compatible",
+      "statsAccessibilityLabel": "Estadísticas de reproducción",
+      "statsAccessibilityHint": "Muestra calidad, datos consumidos y estado",
+      "playRadioAccessibility": "Reproducir radio",
+      "pauseRadioAccessibility": "Pausar radio",
+      "offlineRetryAccessibility": "Sin conexión, reproducir para reintentar",
+      "connectingLabel": "Conectando",
+      "sleepTimerAccessibility": "Temporizador de apagado",
+      "sleepTimerRemainingAccessibilityFormat": "Temporizador de apagado, quedan %d minutos",
+      "programEndsNow": "Termina ahora",
+      "programRemainingMinutesFormat": "Quedan %d min",
+      "programRemainingHoursFormat": "Quedan %d h",
+      "programRemainingHoursMinutesFormat": "Quedan %d h %d min",
+      "stationPillTitle": "Radio FM - SMRTV",
+      "stationFormat": "%1$@: %2$@",
+      "equalizerAccessibilityLabel": "Ecualizador visual",
+      "miniPlaceholder": "SM+",
+      "bitrateText": "128 kbps",
+      "downloadSpeedText": "16.0 KB/s",
+      "totalMBText": "0.0 MB",
+      "dataSourceText": "Zeno • 128 kbps",
+      "totalMBFormat": "%.1f MB",
+      "placeholderArtworkText": "SM+",
+      "placeholderProgramFallback": "SMRTV-FM",
+      "carPlayAlbumTitle": "SMRTV-FM 88.5",
+      "stations": [
+        {
+          "city": "Morelia",
+          "freq": "88.5 FM"
+        },
+        {
+          "city": "Zitácuaro",
+          "freq": "103.1 FM"
+        },
+        {
+          "city": "Apatzingán",
+          "freq": "97.5 FM"
+        },
+        {
+          "city": "Ciudad Hidalgo",
+          "freq": "99.7 FM"
+        },
+        {
+          "city": "Jiquilpan",
+          "freq": "95.9 FM"
+        },
+        {
+          "city": "La Piedad",
+          "freq": "88.7 FM"
+        },
+        {
+          "city": "Lázaro Cárdenas",
+          "freq": "94.7 FM"
+        },
+        {
+          "city": "Puruándiro",
+          "freq": "104.9 FM"
+        },
+        {
+          "city": "Tacámbaro",
+          "freq": "95.9 FM"
+        },
+        {
+          "city": "Uruapan",
+          "freq": "99.7 FM"
+        },
+        {
+          "city": "Zacapu",
+          "freq": "96.9 FM"
+        },
+        {
+          "city": "Zamora",
+          "freq": "103.1 FM"
+        }
+      ]
     },
     "programs": {
       "title": "Programación",
@@ -1287,7 +1366,49 @@
       "detailDuration": "Duración",
       "detailDays": "Días",
       "detailCategory": "Categoría",
-      "detailClose": "Cerrar"
+      "detailClose": "Cerrar",
+      "notificationTitleFormat": "SMRTV 88.5 FM — %1$@",
+      "notificationBodyFormat": "Está por comenzar con %1$@ • %2$@",
+      "endsNow": "Termina ahora",
+      "endsInMinutesFormat": "Termina en %d min",
+      "endsInHoursMinutesFormat": "Termina en %dh %dmin",
+      "daypartEarlyMorning": "Madrugada",
+      "daypartMorning": "Mañana",
+      "daypartAfternoon": "Tarde",
+      "daypartNight": "Noche",
+      "shareProgramTemplate": "Estoy escuchando %1$@ con %2$@ en SMRTV %3$@ - %4$@",
+      "removeFavorite": "Quitar de favoritos",
+      "addFavorite": "Añadir a favoritos",
+      "removeReminder": "Quitar recordatorio",
+      "remindBefore": "Recordarme 5 min antes",
+      "playedToday": "Hoy pero ya sonaron",
+      "favorites": "Favoritos",
+      "today": "Hoy",
+      "tipTitle": "TIP: TOCA LOS ICONOS EN CADA PROGRAMA",
+      "hintFavorite": "Favorito",
+      "hintReminder": "Recordatorio",
+      "myFavorites": "Mis favoritos",
+      "seeAll": "Ver todos",
+      "noFavorites": "Aún no tienes favoritos",
+      "cardAccessibilityFormat": "%1$@ %2$@ %3$@, %4$@",
+      "durationMinutesFormat": "%d min",
+      "durationHoursFormat": "%d h",
+      "durationHoursMinutesFormat": "%d h %d min",
+      "allDays": "Todos los días",
+      "weekdays": "Lun - Vie",
+      "weekend": "Fin de semana",
+      "detailFavorite": "Favorito",
+      "detailInFavorites": "En favoritos",
+      "detailSaveFavorite": "Guardar en favoritos",
+      "detailSavedFavorite": "Guardado en tus favoritos",
+      "detailReminder": "Recordatorio",
+      "detailReminderActive": "Recordatorio activo",
+      "detailReminderAtFormat": "Te avisamos a las %1$@",
+      "detailRemindBefore": "Avisa 5 min antes",
+      "detailRemove": "Quitar",
+      "detailReminderInfoFormat": "Te llega una notificación a las %1$@, 5 min antes de que empiece, los %2$@. Funciona aunque la app esté cerrada, no necesitas calendario.",
+      "detailReminderPromptFormat": "Activa el recordatorio y te avisamos a las %1$@ con una notificación, sin usar calendario.",
+      "detailShareSubtitle": "Comparte este programa"
     },
     "contact": {
       "title": "Contacto",
@@ -1307,7 +1428,14 @@
       "formTitle": "Mándanos un mensaje",
       "formNamePlaceholder": "Tu nombre",
       "formMessagePlaceholder": "Tu mensaje...",
-      "formSendButton": "Enviar por WhatsApp"
+      "formSendButton": "Enviar por WhatsApp",
+      "directTitle": "Contacto directo",
+      "copiedFormat": "Copiado: %1$@",
+      "copyAddress": "Copiar dirección",
+      "openInMaps": "Abrir en Mapas",
+      "rowAccessibilityHint": "Toca para abrir, boton de copiar a la derecha",
+      "stationAddressFull": "José Rosas Moreno #200, Colonia Vista Bella, C.P. 58090, Morelia, Michoacán",
+      "stationAddressFormatted": "José Rosas Moreno #200\nColonia Vista Bella, C.P. 58090\nMorelia, Michoacán"
     },
     "history": {
       "title": "Historial",
@@ -1316,7 +1444,9 @@
       "now": "Ahora",
       "delete": "Borrar",
       "clearAll": "Borrar todo",
-      "close": "Cerrar"
+      "close": "Cerrar",
+      "clearAllConfirmTitle": "¿Borrar todo el historial?",
+      "clearAllConfirmMessage": "Se borrarán todas las canciones de tu historial."
     },
     "sleep": {
       "title": "Sleep Timer",
@@ -1325,7 +1455,9 @@
       "cancelTimer": "Cancelar timer",
       "close": "Cerrar",
       "activeFormat": "Apagado en %d:%02d",
-      "activeShort": "Timer activo"
+      "activeShort": "Timer activo",
+      "autoStopNote": "La radio se detendrá automáticamente al terminar el tiempo.",
+      "shuttingDownIn": "Apagando en"
     },
     "stats": {
       "title": "Estadísticas de Streaming",
@@ -1338,7 +1470,17 @@
       "audioLevelCardTitle": "NIVEL DE AUDIO REAL",
       "tapActive": "MTAudioProcessingTap activo",
       "noSignal": "Sin señal",
-      "close": "Cerrar"
+      "close": "Cerrar",
+      "signalPresent": "Con señal",
+      "speedUnit": "KB/s",
+      "totalLabel": "Total",
+      "programLabel": "Programa",
+      "noProgram": "Sin programa",
+      "stateLabel": "Estado",
+      "bufferingLabel": "Buffering",
+      "pausedLabel": "Pausado",
+      "qualityLabel": "Calidad",
+      "estimatedFormat": "%1$@ (estimado)"
     },
     "share": {
       "title": "Compartir",
@@ -1354,7 +1496,19 @@
       "reconnectingFormat": "Reconectando... %d/5",
       "headphonesDisconnected": "Audífonos desconectados",
       "buffering": "Buffering...",
-      "offline": "Estás sin internet"
+      "offline": "Estás sin internet",
+      "engineStartFailedFormat": "El Engine no arrancó: %1$@",
+      "engineFormatUnrecognized": "No se pudo decodificar el stream (formato no reconocido). El AVPlayer sigue disponible como respaldo.",
+      "serverHTTPFormat": "El servidor devolvió HTTP %d. Revisa la URL del stream.",
+      "statusReady": "Listo",
+      "statusStopped": "Detenido",
+      "statusConnecting": "Conectando…",
+      "statusPlaying": "Sonando",
+      "statusBuffering": "Buffering…",
+      "statusError": "Error",
+      "statusConnectionLost": "Conexión perdida. Reintentando…",
+      "remoteConfigRejected": "Config remota rechazada: streamURL no válido. Se sigue usando la config local.",
+      "remoteConfigUpdateFailed": "No se pudo actualizar el smrtv-config remoto. Se sigue usando la última carga buena."
     },
     "general": {
       "close": "Cerrar",
@@ -1365,7 +1519,53 @@
       "share": "Compartir",
       "loading": "Cargando...",
       "retry": "Reintentar",
-      "copied": "Copiado"
+      "copied": "Copiado",
+      "emptyValue": "—"
+    },
+    "more": {
+      "myPrograms": "Mis programas",
+      "favorites": "Favoritos",
+      "removeAll": "Quitar todos",
+      "noFavorites": "Aún no tienes favoritos. En Programas toca el corazón de la tarjeta.",
+      "reminders": "Recordatorios",
+      "turnOffAll": "Apagar todos",
+      "noReminders": "Sin recordatorios. En Programas toca la campana de la tarjeta, te avisamos 5 min antes.",
+      "reminderSubtitleFormat": "Avisa 5 min antes • %1$@",
+      "clearFavoritesTitle": "¿Quitar todos los favoritos?",
+      "clearFavoritesMessage": "Se quitarán todos tus programas favoritos.",
+      "clearRemindersTitle": "¿Apagar todos los recordatorios?",
+      "clearRemindersMessage": "Se cancelarán todas las notificaciones de programas.",
+      "actions": "Acciones",
+      "sleepMinutesRemainingFormat": "%d min restantes",
+      "historyCountFormat": "%d canciones",
+      "liveNowSection": "En vivo ahora",
+      "nowBadge": "AHORA",
+      "tapToListenLive": "Toca para escuchar en vivo",
+      "configuration": "Configuración",
+      "updating": "Actualizando…",
+      "configLoaded": "Config cargada",
+      "notLoaded": "Sin cargar",
+      "configVersionFormat": "smrtv-config v%d • %d programas",
+      "lastLoad": "Última carga",
+      "never": "Nunca",
+      "imagesUpdatedFormat": "Imágenes actualizadas: %d programas",
+      "updateConfig": "Actualizar configuración",
+      "updateConfigNote": "Descarga el smrtv-config más reciente y vuelve a bajar las fotos de programas. Solo pasa cuando le das aquí, no automático ni al jalar para actualizar.",
+      "information": "Información",
+      "version": "Versión",
+      "frequency": "Frecuencia",
+      "quality": "Calidad",
+      "configAndImagesUpdatedFormat": "Config e imágenes actualizadas (%d)",
+      "configUpdated": "Config actualizada",
+      "sourceRemote": "Remota",
+      "sourceLocal": "Local",
+      "sourceNotLoaded": "Sin cargar"
+    },
+    "splash": {
+      "logoText": "SM+",
+      "logoSubtitle": "+Radio FM - SMRTV",
+      "loadingAccessibilityLabel": "Cargando SMRTV FM",
+      "loadingPercentFormat": "%d por ciento"
     }
   }
 }
