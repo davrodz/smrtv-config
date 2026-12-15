@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 11,
   "app": {
     "name": "SM+ Radio",
     "frequency": "88.5 FM",
@@ -13,7 +13,9 @@
     "offlineText": "Sin conexión",
     "tapToVinylText": "Toca para ver vinil",
     "tapToLottieText": "Toca para ver animación",
-    "streamURL": "https://stream.zeno.fm/wum7w9rm4zhvv"
+    "streamURL": "https://stream.zeno.fm/wum7w9rm4zhvv",
+    "lowStreamURL": "",
+    "lowBitrateKbps": 64
   },
   "colors": {
     "primary": "#720e30",
@@ -43,7 +45,7 @@
       "name": "Carpe Diem",
       "description": "Carpe Diem con Teresa de Jesús López Florián",
       "host": "Teresa de Jesús López Florián",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/carpe-diem.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/carpe-diem.JPG",
       "days": [
         1,
         2,
@@ -65,7 +67,7 @@
       "name": "La Puerta Mágica",
       "description": "La Puerta Mágica con Adriana Cervantes",
       "host": "Adriana Cervantes",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/la-puerta-magica.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/la-puerta-magica.JPG",
       "days": [
         1,
         2,
@@ -87,7 +89,7 @@
       "name": "La Inmortalidad del Cangrejo",
       "description": "La Inmortalidad del Cangrejo con Claudia Álvarez Medrano",
       "host": "Claudia Álvarez Medrano",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/inmortalidad-cangrejo.JPG",
       "days": [
         1,
         3,
@@ -107,7 +109,7 @@
       "name": "La Mañanera",
       "description": "Transmisión La Mañanera",
       "host": "Claudia sheinbaum",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/la-mananera.JPG",
       "days": [
         1,
         2,
@@ -129,7 +131,7 @@
       "name": "La Puerta Mágica Fin de Semana",
       "description": "La Puerta Mágica - sábado",
       "host": "Adriana Cervantes",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/la-puerta-magica.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/la-puerta-magica.JPG",
       "days": [
         6,
         7
@@ -166,7 +168,7 @@
       "name": "Los Senderos de la Vida",
       "description": "Los Senderos de la Vida con Manuel Ángel Cortés",
       "host": "Manuel Ángel Cortés",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/senderos-vida.jpg",
       "days": [
         7
       ],
@@ -184,7 +186,7 @@
       "name": "Mañanera Michoacán",
       "description": "Mañanera Michoacán",
       "host": "Alfredo Ramírez Bedolla",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/mananera-michoacan.jpg",
       "days": [
         1
       ],
@@ -202,7 +204,7 @@
       "name": "Voz Animal",
       "description": "Voz Animal con Wendy Lara",
       "host": "Wendy Lara",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/voz-animal.JPG",
       "days": [
         6
       ],
@@ -220,7 +222,7 @@
       "name": "Con su Permiso",
       "description": "Con su Permiso con Yazmín David",
       "host": "Yazmín David",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/con-su-permiso.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/con-su-permiso.JPG",
       "days": [
         1,
         3,
@@ -240,7 +242,7 @@
       "name": "Una Historia Una Canción",
       "description": "Una Historia Una Canción con Yazmín David",
       "host": "Yazmín David",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/una-historia-cancion.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/una-historia-cancion.JPG",
       "days": [
         2
       ],
@@ -258,7 +260,7 @@
       "name": "Variaciones",
       "description": "Variaciones con Yazmín David",
       "host": "Yazmín David",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/variaciones-yazmin.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/variaciones-yazmin.JPG",
       "days": [
         4
       ],
@@ -276,7 +278,7 @@
       "name": "El Estanquillo",
       "description": "El Estanquillo con Edith Jiménez",
       "host": "Edith Jiménez",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/el-estanquillo.JPG",
       "days": [
         1
       ],
@@ -294,7 +296,7 @@
       "name": "Conexión",
       "description": "Conexión con Pilar Barrón",
       "host": "Pilar Barrón",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/conexion-pilar.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/conexion-pilar.JPG",
       "days": [
         2,
         3,
@@ -315,7 +317,7 @@
       "name": "Cinco al Compás",
       "description": "Cinco al Compás (DANAUS)",
       "host": "DANAUS",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/cinco-al-compas.JPG",
       "days": [
         7
       ],
@@ -333,7 +335,7 @@
       "name": "Entre Fronteras",
       "description": "Entre Fronteras con Marivel Valle",
       "host": "Marivel Valle",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/entre-fronteras.JPG",
       "days": [
         2
       ],
@@ -351,7 +353,7 @@
       "name": "Conoce tus Derechos",
       "description": "Conoce tus Derechos (CEDH)",
       "host": "Claudia Álvarez Medrano",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/conoce-tus-derechos.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/conoce-tus-derechos.JPG",
       "days": [
         3
       ],
@@ -387,7 +389,7 @@
       "name": "Cosechando Ideas",
       "description": "Cosechando Ideas con Marx Aguirre",
       "host": "Marx Aguirre",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/cosechando-ideas.jpg",
       "days": [
         1
       ],
@@ -445,7 +447,7 @@
       "name": "Abrazos Sonoros",
       "description": "Abrazos Sonoros",
       "host": "Magali Soriano",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/abrazos-sonoros.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/abrazos-sonoros.JPG",
       "days": [
         1
       ],
@@ -479,10 +481,10 @@
     },
     {
       "id": "smrtv-noticias-radio",
-      "name": "SMRTV Noticias - Periodismo Radiofónico",
-      "description": "SMRTV Noticias - Periodismo Radiofónico con Dafne Gutiérrez, Rafael Silva y Erich Cerpa",
-      "host": "Dafne Gutiérrez, Rafael Silva y Erich Cerpa",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "name": "+Noticias - Periodismo Radiofónico",
+      "description": "SMRTV Noticias - Periodismo Radiofónico con Dafne Gutiérrez y Erich Cerpa",
+      "host": "Dafne Gutiérrez y Erich Cerpa",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/smrtv-noticias-radio.JPG",
       "days": [
         1,
         2,
@@ -493,7 +495,7 @@
       "startTime": "14:00",
       "endTime": "15:00",
       "category": "Noticias",
-      "longDescription": "SMRTV Noticias - Periodismo Radiofónico con Dafne Gutiérrez, Rafael Silva y Erich Cerpa. Escúchalo de lunes a viernes, de 14:00 a 15:00 en 88.5 FM.",
+      "longDescription": "SMRTV Noticias - Periodismo Radiofónico con Dafne Gutiérrez y Erich Cerpa. Escúchalo de lunes a viernes, de 14:00 a 15:00 en 88.5 FM.",
       "tags": [
         "Noticias",
         "En vivo"
@@ -562,7 +564,7 @@
       "name": "Carpe Diem",
       "description": "Carpe Diem vespertino con Teresa de Jesús López Florián",
       "host": "Teresa de Jesús López Florián",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/carpe-diem.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/carpe-diem.JPG",
       "days": [
         1,
         2,
@@ -584,7 +586,7 @@
       "name": "El Arte de lo Bueno y lo Justo",
       "description": "El Arte de lo Bueno y lo Justo",
       "host": "",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/el-arte-de-lo-bueno-y-lo-justo.jpg",
       "days": [
         1
       ],
@@ -638,7 +640,7 @@
       "name": "Idilio: Dos con Salsa",
       "description": "Idilio: Dos con Salsa con Rubén Villagrán",
       "host": "Rubén Villagrán",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/idilio-dos-con-salsa.JPG",
       "days": [
         7
       ],
@@ -656,7 +658,7 @@
       "name": "Saber Más",
       "description": "Saber Más (UMSNH)",
       "host": "UMSNH",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/saber-mas.JPG",
       "days": [
         1
       ],
@@ -692,7 +694,7 @@
       "name": "Los Sonidos de la Música",
       "description": "Los Sonidos de la Música - Conservatorio de las Rosas",
       "host": "Conservatorio de las Rosas",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/sonidos-musica-rosas.JPG",
       "days": [
         1
       ],
@@ -729,7 +731,7 @@
       "name": "El Estanquillo",
       "description": "El Estanquillo con Edith Jiménez - vespertino",
       "host": "Edith Jiménez",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/el-estanquillo.JPG",
       "days": [
         3
       ],
@@ -763,9 +765,9 @@
     {
       "id": "circulo-crianza",
       "name": "Círculo de Crianza, Educando con Amor",
-      "description": "Círculo de Crianza, Educando con Amor con Janet Sigala",
+      "description": "Círculo de Crianza, Educando con Amor con Gladis Alvarez",
       "host": "Janet Sigala",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/circulo-crianza.JPG",
       "days": [
         1
       ],
@@ -855,7 +857,7 @@
       "name": "Recargado 2.0",
       "description": "Recargado 2.0 con Adriana Cervantes",
       "host": "Adriana Cervantes",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/recargado-2-0.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/recargado-2-0.JPG",
       "days": [
         1,
         3
@@ -892,7 +894,7 @@
       "name": "Noticiero Científico",
       "description": "Noticiero Científico y Cultural Iberoamericano (NCC)",
       "host": "Ana Cristina Olvera e Iván Carrillo",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/noticiero-cientifico.JPG",
       "days": [
         1
       ],
@@ -910,7 +912,7 @@
       "name": "Concierto Urbano Radio",
       "description": "Concierto Urbano Radio",
       "host": "Ángel Maldonado",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/concierto-urbano.JPG",
       "days": [
         3
       ],
@@ -928,7 +930,7 @@
       "name": "Nocturnia",
       "description": "Nocturnia con Eduardo Bermúdez",
       "host": "Eduardo Bermúdez",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/nocturnia.JPG",
       "days": [
         5
       ],
@@ -946,7 +948,7 @@
       "name": "Variaciones (Repetición)",
       "description": "Variaciones (Repetición) con Yazmín David",
       "host": "Yazmín David",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/variaciones-yazmin.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/variaciones-yazmin.JPG",
       "days": [
         7
       ],
@@ -964,7 +966,7 @@
       "name": "Una Historia Una Canción (Repetición)",
       "description": "Una Historia Una Canción (Repetición)",
       "host": "",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/una-historia-cancion.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/una-historia-cancion.JPG",
       "days": [
         4
       ],
@@ -1000,7 +1002,7 @@
       "name": "La Historia de la Resistencia",
       "description": "La Historia de la Resistencia Auditiva con Héctor Jacobo",
       "host": "Héctor Jacobo",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/historia-resistencia.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/historia-resistencia.JPG",
       "days": [
         1
       ],
@@ -1018,7 +1020,7 @@
       "name": "El Extraño Retorno del Dr. Vinilo",
       "description": "El Extraño Retorno del Dr. Vinilo con Héctor Jacobo",
       "host": "Héctor Jacobo",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/extrano-retorno-venlo.JPG",
       "days": [
         2
       ],
@@ -1036,7 +1038,7 @@
       "name": "El Archivo del Centinela",
       "description": "El Archivo del Centinela con Héctor Jacobo",
       "host": "Héctor Jacobo",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/archivo-centinela.JPG",
       "days": [
         3
       ],
@@ -1054,7 +1056,7 @@
       "name": "Pulso 106.9",
       "description": "Pulso 106.9 con Sonia León",
       "host": "Sonia León",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/pulso-106-9.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/pulso-106-9.JPG",
       "days": [
         4
       ],
@@ -1072,7 +1074,7 @@
       "name": "La Hora Nacional",
       "description": "La Hora Nacional",
       "host": "Leonora Milán y Javier Ramírez",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/hora-nacional.JPG",
       "days": [
         7
       ],
@@ -1108,7 +1110,7 @@
       "name": "Media Hora Estatal",
       "description": "Media Hora Estatal",
       "host": "Pilar Barrón",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/media-hora-estatal.JPG",
       "days": [
         7
       ],
@@ -1144,7 +1146,7 @@
       "name": "Pulso 106.9 Sabado",
       "description": "Pulso 106.9 con Sonia León",
       "host": "Sonia León",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/pulso-106-9.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/pulso-106-9.JPG",
       "days": [
         6
       ],
@@ -1162,7 +1164,7 @@
       "name": "Recargado 2.0 2 horas",
       "description": "Recargado 2.0 con Adriana Cervantes",
       "host": "Adriana Cervantes",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/recargado-2-0.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/recargado-2-0.JPG",
       "days": [
         5
       ],
@@ -1199,7 +1201,7 @@
       "name": "Tu Espacio Musical",
       "description": "Tu espacio musical ",
       "host": "Oswaldo García y Jessica Dominguez",
-      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/default.jpg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/davrodz/smrtv-config@main/assets/programs/tu-espacio-musical.JPG",
       "days": [
         1,
         2,
@@ -1446,7 +1448,13 @@
       "clearAll": "Borrar todo",
       "close": "Cerrar",
       "clearAllConfirmTitle": "¿Borrar todo el historial?",
-      "clearAllConfirmMessage": "Se borrarán todas las canciones de tu historial."
+      "clearAllConfirmMessage": "Se borrarán todas las canciones de tu historial.",
+      "shareSong": "Compartir canción",
+      "openInAppleMusic": "Abrir en Apple Music",
+      "openInSpotify": "Abrir en Spotify",
+      "copyTitle": "Copiar título",
+      "shareSongFormat": "Estoy escuchando %1$@ de %2$@ en SM+ Radio",
+      "songActionsAccessibility": "Opciones de la canción"
     },
     "sleep": {
       "title": "Sleep Timer",
@@ -1559,7 +1567,22 @@
       "configUpdated": "Config actualizada",
       "sourceRemote": "Remota",
       "sourceLocal": "Local",
-      "sourceNotLoaded": "Sin cargar"
+      "sourceNotLoaded": "Sin cargar",
+      "equalizer": "Ecualizador",
+      "bass": "Graves",
+      "treble": "Agudos",
+      "presetFlat": "Plano",
+      "presetBass": "Graves",
+      "presetVoice": "Voz",
+      "presetBright": "Brillante",
+      "programmingUpdated": "Programación actualizada",
+      "audioQuality": "Calidad de audio",
+      "qualityAuto": "Automática",
+      "qualityHigh": "Alta",
+      "qualitySaver": "Ahorro de datos",
+      "qualityAutoSubtitle": "Baja la calidad si la señal móvil es mala",
+      "qualityConsumptionFormat": "%d kbps • ≈ %d MB/h",
+      "saverActive": "Ahorro activo ahora"
     },
     "splash": {
       "logoText": "SM+",
