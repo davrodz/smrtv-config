@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "app": {
     "name": "SM+ Radio",
     "frequency": "88.5 FM",
@@ -1238,8 +1238,8 @@
     },
     "player": {
       "stats": "Stats",
-      "sleep": "Sleep",
-      "history": "Historial",
+      "sleep": "Modo sueño",
+      "history": "Historial de canciones",
       "share": "Compartir",
       "followUs": "Síguenos",
       "bitrateTitle": "BITRATE",
@@ -1515,6 +1515,7 @@
       "statusBuffering": "Buffering…",
       "statusError": "Error",
       "statusConnectionLost": "Conexión perdida. Reintentando…",
+      "statusSignalSilent": "La señal llegó sin audio. Reconectando…",
       "remoteConfigRejected": "Config remota rechazada: streamURL no válido. Se sigue usando la config local.",
       "remoteConfigUpdateFailed": "No se pudo actualizar el smrtv-config remoto. Se sigue usando la última carga buena."
     },
