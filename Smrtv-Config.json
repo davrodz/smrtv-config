@@ -1457,7 +1457,7 @@
       "songActionsAccessibility": "Opciones de la canción"
     },
     "sleep": {
-      "title": "Sleep Timer",
+      "title": "Modo sueño",
       "subtitle": "Apagado automático",
       "minutesFormat": "%d minutos",
       "cancelTimer": "Cancelar timer",
