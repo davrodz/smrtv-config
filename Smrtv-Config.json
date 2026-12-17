@@ -1536,7 +1536,13 @@
       "qualitySaver": "Ahorro de datos",
       "qualityAutoSubtitle": "Baja la calidad si la señal móvil es mala",
       "qualityConsumptionFormat": "%d kbps • ≈ %d MB/h",
-      "saverActive": "Ahorro activo ahora"
+      "saverActive": "Ahorro activo ahora",
+      "logSection": "Diagnóstico",
+      "shareLog": "Compartir registro",
+      "shareLogSubtitle": "Registro local de errores para diagnóstico",
+      "clearLog": "Borrar registro",
+      "clearLogConfirmTitle": "¿Borrar el registro?",
+      "clearLogConfirmMessage": "Se borrará el registro local de diagnóstico. No afecta la reproducción ni tus favoritos."
     },
     "splash": {
       "logoText": "SM+",
